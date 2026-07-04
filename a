@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đất nước Việt Nam</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/theme/white.css">
+
+<style>
+body{
+    background:#f4f4f4;
+}
+
+.reveal h1,h2{
+    color:#c62828;
+}
+
+.reveal section{
+    text-align:left;
+}
+
+.title{
+    text-align:center;
+}
+
+img{
+    max-height:350px;
+    border-radius:10px;
+}
+
+.two-column{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+ul{
+    font-size:28px;
+    line-height:1.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="reveal">
+<div class="slides">
+
+<section>
+<div class="title">
+<h1>ĐẤT NƯỚC VIỆT NAM</h1>
+<h3>Vẻ đẹp - Con người - Văn hóa</h3>
+<p>🇻🇳</p>
+</div>
+</section>
+
+<section>
+<h2>1. Giới thiệu chung</h2>
+
+<div class="two-column">
+
+<div style="width:55%">
+<ul>
+<li>Tên đầy đủ: Cộng hòa Xã hội Chủ nghĩa Việt Nam</li>
+<li>Thủ đô: Hà Nội</li>
+<li>Diện tích: khoảng 331.000 km²</li>
+<li>Dân số: hơn 100 triệu người</li>
+<li>54 dân tộc anh em</li>
+</ul>
+</div>
+
+<div style="width:45%">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Vietnam.svg">
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>2. Vị trí địa lý</h2>
+
+<ul>
+<li>Nằm ở Đông Nam Á</li>
+<li>Giáp Trung Quốc, Lào và Campuchia</li>
+<li>Đường bờ biển dài hơn 3.260 km</li>
+<li>Nhiều đảo và quần đảo đẹp</li>
+</ul>
+
+</section>
+
+<section>
+<h2>3. Thiên nhiên Việt Nam</h2>
+
+<ul>
+<li>Địa hình đa dạng</li>
+<li>Nhiều vườn quốc gia</li>
+<li>Rừng nhiệt đới phong phú</li>
+<li>Khí hậu nhiệt đới gió mùa</li>
+</ul>
+
+</section>
+
+<section>
+<h2>4. Danh lam thắng cảnh</h2>
+
+<ul>
+<li>Vịnh Hạ Long</li>
+<li>Phố cổ Hội An</li>
+<li>Phong Nha - Kẻ Bàng</li>
+<li>Ruộng bậc thang Sa Pa</li>
+<li>Đà Nẵng và bán đảo Sơn Trà</li>
+</ul>
+
+</section>
+
+<section>
+<h2>5. Văn hóa</h2>
+
+<ul>
+<li>54 dân tộc</li>
+<li>Áo dài truyền thống</li>
+<li>Nón lá</li>
+<li>Múa rối nước</li>
+<li>Lễ hội quanh năm</li>
+</ul>
+
+</section>
+
+<section>
+<h2>6. Ẩm thực Việt Nam</h2>
+
+<ul>
+<li>Phở</li>
+<li>Bánh mì</li>
+<li>Bún bò Huế</li>
+<li>Nem rán</li>
+<li>Gỏi cuốn</li>
+<li>Cà phê Việt Nam</li>
+</ul>
+
+</section>
+
+<section>
+<h2>7. Con người Việt Nam</h2>
+
+<ul>
+<li>Thân thiện</li>
+<li>Hiếu khách</li>
+<li>Chăm chỉ</li>
+<li>Yêu nước</li>
+<li>Hiếu học</li>
+</ul>
+
+</section>
+
+<section>
+<h2>8. Thành tựu phát triển</h2>
+
+<ul>
+<li>Kinh tế tăng trưởng mạnh</li>
+<li>Xuất khẩu hàng đầu nhiều lĩnh vực</li>
+<li>Phát triển công nghệ số</li>
+<li>Du lịch quốc tế phát triển</li>
+</ul>
+
+</section>
+
+<section>
+<h2>9. Việt Nam hôm nay và tương lai</h2>
+
+<ul>
+<li>Chuyển đổi số</li>
+<li>Phát triển AI và STEM</li>
+<li>Bảo vệ môi trường</li>
+<li>Hội nhập quốc tế</li>
+</ul>
+
+</section>
+
+<section>
+<div class="title">
+<h1>Xin cảm ơn!</h1>
+
+<h3>Tự hào là người Việt Nam 🇻🇳</h3>
+
+<p>Việt Nam - Đất nước hòa bình, thân thiện và phát triển.</p>
+
+</div>
+</section>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.js"></script>
+
+<script>
+Reveal.initialize({
+    hash:true,
+    slideNumber:true,
+    transition:'slide'
+});
+</script>
+
+</body>
+</html>
